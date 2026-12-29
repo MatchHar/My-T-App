@@ -25,13 +25,11 @@ your own TeslaMate server.**
 > Activities, and software notifications after secure pairing. See
 > [feature availability](docs/FEATURE_AVAILABILITY.md).
 
-Verified on **September 11, 2026**: **My T 6.01 is publicly available**.
-Apple reports a release timestamp of `2026-09-11T16:28:14Z`. Check Apple's
-listing and the generated record for subsequent public releases.
+**My T 8.19** · [App Store release](https://apps.apple.com/ca/app/my-t-data/id6780299502) · December 28, 2026 (UTC)
 
-<p><a href="https://www.my-tesla.app/en/#my-t-video"><img src="https://www.my-tesla.app/assets/promo/myt-6.01-en.jpg" width="220" alt="My T 6.01 promotional video"></a></p>
-
-[Watch the My T 6.01 promotional video](https://www.my-tesla.app/en/#my-t-video).
+Follow charging progress on the Overview battery ring, Lock Screen and Dynamic Island.
+Changing the price for one charging session now updates the calendar and saved places.
+[See all 8.19 changes](docs/FEATURE_AVAILABILITY.md#english).
 
 [![Latest Companion release](https://img.shields.io/github/v/release/MatchHar/My-T-Companion?display_name=tag&sort=semver)](https://github.com/MatchHar/My-T-Companion/releases/latest)
 [![App Store version](https://img.shields.io/itunes/v/6780299502?label=App%20Store)](https://apps.apple.com/app/id6780299502)
@@ -87,7 +85,7 @@ consider the optional My T Companion if it is not already included.
 - Also supports Tessie as a separate optional data source.
 - Stores connection credentials in the iOS Keychain.
 
-### New in 6.01: travel together
+### Travel together
 
 Together shows two vehicles on one map, with their reported speeds, positions,
 and the **driving-road distance** from your selected vehicle to the other.
@@ -105,6 +103,17 @@ pairing alone does not enable it. [Sharing, setup, and limits](docs/TOGETHER.md)
 <p><img src="docs/images/en/11-together-preview.png" width="300" alt="Together in 6.01: two demonstration cars and driving-road distance on one map"></p>
 
 This 6.01 product image uses demonstration vehicles and locations.
+
+<details>
+<summary>Together launch video and announcement · September 11, 2026</summary>
+
+> My T 6.01 is publicly available.
+
+<p><a href="https://www.my-tesla.app/en/#my-t-video"><img src="https://www.my-tesla.app/assets/promo/myt-6.01-en.jpg" width="220" alt="My T 6.01 promotional video"></a></p>
+
+[Watch the My T 6.01 promotional video](https://www.my-tesla.app/en/#my-t-video).
+
+</details>
 
 ### Long-term parking, event by event
 

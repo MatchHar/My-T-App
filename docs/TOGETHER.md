@@ -1,15 +1,11 @@
 # Together / 同行
 
-Verified September 11, 2026: **My T 6.01 is publicly available**. Together is
-included in this release; Friend Together still requires enabled, secured
-Companion services for both owners. Check [availability](FEATURE_AVAILABILITY.md)
-and [Apple](https://apps.apple.com/app/id6780299502).
+My T introduced Together in 6.01. Friend Together requires both owners to
+enable and secure Companion. See [feature availability](FEATURE_AVAILABILITY.md).
 
-2026 年 9 月 11 日核对：**My T 6.01 已公开上架**，包含同行；朋友同行仍需双方
-配置并启用安全的 Companion 共享服务。
+My T 自 6.01 起提供同行功能。使用朋友同行时，双方车主均须启用 Companion 并配置安全共享。
 
-2026 年 9 月 11 日核對：**My T 6.01 已公開上架**，包含同行；朋友同行仍需雙方
-設定並啟用安全的 Companion 分享服務。
+My T 自 6.01 起提供同行功能。使用朋友同行時，雙方車主均須啟用 Companion 並設定安全分享。
 
 ## English
 
