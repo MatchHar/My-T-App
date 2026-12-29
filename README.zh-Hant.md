@@ -21,12 +21,9 @@
 > 用於增強停車歷史、真實軌跡，以及安全配對後的選用即時動態與軟體推播。詳情請參閱
 > [功能可用性說明](docs/FEATURE_AVAILABILITY.md)。
 
-**2026 年 9 月 11 日核對：My T 6.01 已公開上架。** Apple 回報的發布時間為
-`2026-09-11T16:28:14Z`。之後的公開版本請以 Apple 產品頁和自動產生的記錄為準。
+**My T 8.19** · [App Store 上架](https://apps.apple.com/ca/app/my-t-data/id6780299502) · 2026 年 12 月 28 日（UTC）
 
-<p><a href="https://www.my-tesla.app/zh-hant/#my-t-video"><img src="https://www.my-tesla.app/assets/promo/myt-6.01-zh-hant.jpg" width="220" alt="My T 6.01 宣傳影片"></a></p>
-
-[觀看 My T 6.01 宣傳影片](https://www.my-tesla.app/zh-hant/#my-t-video)。
+在總覽電量環、鎖定畫面和動態島上，透過動畫查看充電進度。修改單次充電電價後，行事曆和收藏地點的費用會同步更新。[查看 8.19 的全部更新](docs/FEATURE_AVAILABILITY.md#繁體中文)。
 
 [![Companion 最新版本](https://img.shields.io/github/v/release/MatchHar/My-T-Companion?display_name=tag&sort=semver)](https://github.com/MatchHar/My-T-Companion/releases/latest)
 [![App Store 版本](https://img.shields.io/itunes/v/6780299502?label=App%20Store)](https://apps.apple.com/app/id6780299502)
@@ -72,7 +69,7 @@ My T，最後按需安裝尚未包含的 My T 擴充服務。
 - 亦可將 Tessie 作為另一種獨立資料來源。
 - 連線憑證儲存於 iOS Keychain。
 
-### 6.01 新功能：同行
+### 同行
 
 同行模式在同一張地圖顯示兩車的位置、已回報速度，以及從所選車輛前往另一輛車
 的**導航道路距離**。可切換兩車全覽、以我為主和查看對方，選擇正北向上或依車輛
@@ -87,6 +84,17 @@ My T，最後按需安裝尚未包含的 My T 擴充服務。
 <p><img src="docs/images/zh-Hant/11-together-preview.png" width="300" alt="6.01 同行：兩輛示範車與導航道路距離顯示在同一地圖"></p>
 
 此 6.01 產品圖片使用示範車輛和位置。
+
+<details>
+<summary>同行首發影片與公告 · 2026 年 9 月 11 日</summary>
+
+> My T 6.01 已公開上架。
+
+<p><a href="https://www.my-tesla.app/zh-hant/#my-t-video"><img src="https://www.my-tesla.app/assets/promo/myt-6.01-zh-hant.jpg" width="220" alt="My T 6.01 宣傳影片"></a></p>
+
+[觀看 My T 6.01 宣傳影片](https://www.my-tesla.app/zh-hant/#my-t-video)。
+
+</details>
 
 ### 長期停車：逐個動作查看
 

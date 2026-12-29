@@ -4,6 +4,9 @@
 
 ## Recent documentation updates
 
+- Verified My T 8.19 on the Canadian and US App Stores on December 29, 2026.
+  Updated the public release record, homepage and feature guide in three languages.
+
 - September 11, 2026: verified public My T 6.01 against Apple's lookup, updated
   the generated release record and three-language availability/privacy copy,
   and linked the localized promotional videos. Together is released; Friend
