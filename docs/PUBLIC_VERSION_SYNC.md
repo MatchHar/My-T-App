@@ -1,35 +1,49 @@
 # Public App Store version synchronization
 
-The daily workflow reads Apple's public lookup for My T only. It never reads
-private App Store Connect review state and does not upload or publish an App.
-Unchanged responses do not produce daily timestamp commits; unexpected apps,
-malformed versions and backwards versions fail without changing the record.
+[Sync public App Store version](../.github/workflows/app-store-version.yml)
+checks [Apple’s Canadian listing](https://itunes.apple.com/lookup?id=6780299502&country=ca)
+for app 6780299502 at 03:17, 09:17, 15:17 and 21:17 UTC. Apple’s listing and
+GitHub scheduling can lag. Run the workflow on main to check on demand.
 
-Changes go to a version-and-base-specific `automation/app-store-version-*`
-branch, containing only `docs/app-store-release.json`. The workflow creates or
-reuses its pull request, explicitly dispatches the read-only documentation
-workflow on that branch, and requests squash auto-merge. The existing required
-`links`, `public-boundary`, `language-parity` and `secrets` checks and strict
-up-to-date protection remain authoritative. There is no direct push to main,
-force push, review-approval step or administrator bypass.
+Only the public documentation repository is checked out. The job reads no
+private repositories, device records, signing credentials or App Store Connect
+data. It uses the repository-scoped GitHub token. The parser accepts one matching
+app, a numeric version and a valid UTC release time. It rejects future dates and
+version rollbacks. The product name and links are fixed. Store descriptions and
+release notes never become Markdown or executable instructions.
 
-Explicit dispatch matters: events produced with `GITHUB_TOKEN` do not normally
-run push workflows, and token-created PR workflows may require approval.
-`workflow_dispatch` is supported by GitHub for this case.
+## Generated fields
 
-Repository configuration must allow Actions to create pull requests and allow
-auto-merge. The default workflow token permission may remain read-only; this
-one job requests only contents, pull-request and Actions write access. The
-workflow never changes repository settings and needs no PAT, stored GitHub
-App key or new secret. If the required settings are disabled, its failing
-step makes the missing permission visible rather than bypassing protection.
+- [Public release record](app-store-release.json) includes the version, Apple’s
+  release time and the time the record changed.
+- Three localized READMEs and the three public rows in the
+  [feature guide](FEATURE_AVAILABILITY.md) display the same version and date.
+  Keep each release marker immediately before its line or table header.
+- Historical highlights, videos and changelogs stay attached to the release
+  they describe. Editors write new highlights separately.
 
-To verify a changed record, dispatch `Sync public App Store version` on main,
-inspect the generated JSON-only PR, its head-SHA documentation checks and its
-protected merge. Dispatch again to verify the no-change path. Public release
-JSON is the automated current record; dated feature/review snapshots in prose
-remain historical snapshots until deliberately updated.
+A repeat lookup with no changes creates no commit. A stale display can be
+repaired even if the version record is current. A changed listing goes to a
+version-and-base-specific branch. The job checks the changed paths, verifies
+an existing candidate before reusing it, creates or reuses a pull request,
+dispatches the read-only documentation checks and requests a squash merge
+pinned to the candidate commit.
 
-References: [GITHUB_TOKEN events](https://docs.github.com/en/actions/concepts/security/github_token),
-[workflow triggers](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow),
-[repository Actions settings](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository).
+## Repository settings and recovery
+
+Keep workflow permissions read-only by default. The sync job alone requests
+contents, pull request and Actions write permissions. GitHub’s combined option
+for creating and approving pull requests is required for creation. The job
+never approves its own changes. Enable squash merging and auto-merge. Keep
+strict checks for links, public-boundary, language-parity and secrets on main.
+The job never pushes to main or bypasses protection.
+
+If a run fails, check its log and the candidate PR. Resolve failed checks or
+missing permissions and rerun on main. Verify the merged record, then run
+again to check the no-change path. GitHub may disable a public schedule
+after 60 days without repository activity. Re-enable it in Actions and
+dispatch the workflow manually to catch up.
+
+[Workflow permissions](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository)
+· [Schedule behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
+· [GitHub token events](https://docs.github.com/en/actions/concepts/security/github_token)

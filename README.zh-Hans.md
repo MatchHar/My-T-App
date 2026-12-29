@@ -21,7 +21,10 @@
 > 用于增强停车历史、真实轨迹，以及安全配对后的可选实时活动与软件通知。详情请看
 > [功能可用性说明](docs/FEATURE_AVAILABILITY.md)。
 
+<!-- public-release:current -->
 **My T 8.19** · [App Store 上架](https://apps.apple.com/ca/app/my-t-data/id6780299502) · 2026 年 12 月 28 日（UTC）
+
+**8.19 更新摘要**
 
 在概览电量环、锁屏和灵动岛上，通过动画查看充电进度。修改单次充电电价后，日历和收藏地点的费用会同步更新。[查看 8.19 的全部更新](docs/FEATURE_AVAILABILITY.md#简体中文)。
 

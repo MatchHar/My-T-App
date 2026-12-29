@@ -2,7 +2,7 @@ name: Sync public App Store version
 
 on:
   schedule:
-    - cron: "17 9 * * *"
+    - cron: "17 3,9,15,21 * * *"
   workflow_dispatch:
 
 permissions:
@@ -14,7 +14,8 @@ concurrency:
 
 jobs:
   sync:
-    if: github.ref == 'refs/heads/main'
+    if: github.repository == 'MatchHar/My-T-App' && github.ref == 'refs/heads/main'
+    timeout-minutes: 12
     runs-on: ubuntu-24.04
     permissions:
       contents: write
@@ -25,8 +26,10 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Read Apple's public listing
-        run: python3 scripts/sync_app_store_release.py
+      - name: Check Apple’s Canadian listing and update public version fields
+        run: |
+          scripts/verify-public-boundary.sh
+          python3 -B scripts/sync_app_store_release.py
       - name: Propose changed record and request protected merge
         env:
           GH_TOKEN: ${{ github.token }}

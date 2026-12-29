@@ -25,7 +25,10 @@ your own TeslaMate server.**
 > Activities, and software notifications after secure pairing. See
 > [feature availability](docs/FEATURE_AVAILABILITY.md).
 
+<!-- public-release:current -->
 **My T 8.19** · [App Store release](https://apps.apple.com/ca/app/my-t-data/id6780299502) · December 28, 2026 (UTC)
+
+**8.19 highlights**
 
 Follow charging progress on the Overview battery ring, Lock Screen and Dynamic Island.
 Changing the price for one charging session now updates the calendar and saved places.

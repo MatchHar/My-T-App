@@ -21,7 +21,10 @@
 > 用於增強停車歷史、真實軌跡，以及安全配對後的選用即時動態與軟體推播。詳情請參閱
 > [功能可用性說明](docs/FEATURE_AVAILABILITY.md)。
 
+<!-- public-release:current -->
 **My T 8.19** · [App Store 上架](https://apps.apple.com/ca/app/my-t-data/id6780299502) · 2026 年 12 月 28 日（UTC）
+
+**8.19 更新摘要**
 
 在總覽電量環、鎖定畫面和動態島上，透過動畫查看充電進度。修改單次充電電價後，行事曆和收藏地點的費用會同步更新。[查看 8.19 的全部更新](docs/FEATURE_AVAILABILITY.md#繁體中文)。
 

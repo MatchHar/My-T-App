@@ -1,9 +1,10 @@
 # Feature availability / 功能可用性
 
-Verified on 2026-12-29 against the [Canadian](https://itunes.apple.com/lookup?id=6780299502&country=ca) and [US](https://itunes.apple.com/lookup?id=6780299502&country=us) App Store listings.
+[App Store](https://apps.apple.com/app/id6780299502) · [Public version record](app-store-release.json)
 
 ## English
 
+<!-- public-release:en -->
 | Channel | Verified version | Availability |
 | --- | --- | --- |
 | **Public App Store** | **8.19** | Released. [Apple's public lookup](https://itunes.apple.com/lookup?id=6780299502&country=us) reports `2026-12-28T03:30:30Z`. The [Apple listing](https://apps.apple.com/app/id6780299502) and [generated public record](app-store-release.json) identify later public updates. |
@@ -33,6 +34,7 @@ is completed.
 
 ## 简体中文
 
+<!-- public-release:zh-Hans -->
 | 渠道 | 已核对版本 | 可用状态 |
 | --- | --- | --- |
 | **App Store 公开版** | **8.19** | 已上架。[Apple 公开查询](https://itunes.apple.com/lookup?id=6780299502&country=us)报告发布时间为 `2026-12-28T03:30:30Z`。之后的公开更新以 [Apple 产品页](https://apps.apple.com/app/id6780299502)及[自动生成的公开记录](app-store-release.json)为准。 |
@@ -58,6 +60,7 @@ My T 包括长期停车与车辆活动监控、真实观测的锁车／开闭／
 
 ## 繁體中文
 
+<!-- public-release:zh-Hant -->
 | 渠道 | 已核對版本 | 可用狀態 |
 | --- | --- | --- |
 | **App Store 公開版** | **8.19** | 已上架。[Apple 公開查詢](https://itunes.apple.com/lookup?id=6780299502&country=us)回報發布時間為 `2026-12-28T03:30:30Z`。之後的公開更新以 [Apple 產品頁](https://apps.apple.com/app/id6780299502)及[自動產生的公開記錄](app-store-release.json)為準。 |
