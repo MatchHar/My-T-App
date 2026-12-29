@@ -22,7 +22,7 @@
 > [功能可用性说明](docs/FEATURE_AVAILABILITY.md)。
 
 <!-- public-release:current -->
-**My T 8.19** · [App Store 上架](https://apps.apple.com/ca/app/my-t-data/id6780299502) · 2026 年 12 月 28 日（UTC）
+**My T 8.19** · [App Store](https://apps.apple.com/ca/app/my-t-data/id6780299502) · 2026-12-28 (UTC)
 
 **8.19 更新摘要**
 
