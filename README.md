@@ -26,7 +26,7 @@ your own TeslaMate server.**
 > [feature availability](docs/FEATURE_AVAILABILITY.md).
 
 <!-- public-release:current -->
-**My T 8.19** · [App Store](https://apps.apple.com/ca/app/my-t-data/id6780299502) · 2026-12-28 (UTC)
+**My T 8.19** · [App Store](https://apps.apple.com/ca/app/my-t-data/id6780299502) · December 28, 2026 (UTC)
 
 **8.19 highlights**
 
