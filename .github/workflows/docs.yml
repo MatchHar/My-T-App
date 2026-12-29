@@ -3,8 +3,7 @@ name: Documentation safety
 on:
   push:
   pull_request:
-  # GITHUB_TOKEN-created commits do not run push CI. The sync workflow
-  # explicitly dispatches this read-only workflow on its exact candidate ref.
+  # Manual diagnostics only. Required checks run on the pull request.
   workflow_dispatch:
 
 permissions:
