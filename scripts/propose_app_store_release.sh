@@ -56,7 +56,7 @@ number=$(gh pr list --repo "$repo" --base main --head "$branch" --state open --j
 if [ -z "$number" ]; then
   gh pr create --repo "$repo" --base main --head "$branch" \
     --title "docs: sync public App Store version $version" \
-    --body "Apple's public lookup reports My T $version. This automated proposal updates only the public release record and version fields in the multilingual documentation. The documentation workflow is dispatched on the candidate commit, and the existing required checks must pass before squash merge. No App upload, review or server deployment is performed."
+    --body "Apple's public lookup reports My T $version. This automated proposal updates only the public release record and version fields in the multilingual documentation. All four required pull request checks must pass before squash merge. No App upload, review or server deployment is performed."
   for delay in 1 2 4 8 16; do
     number=$(gh pr list --repo "$repo" --base main --head "$branch" --state open --json number --jq '.[0].number // empty')
     [ -n "$number" ] && break
@@ -66,9 +66,7 @@ fi
 test -n "$number" || { echo "Could not resolve the release-record PR" >&2; exit 1; }
 test "$(gh pr view "$number" --repo "$repo" --json headRefOid --jq .headRefOid)" = "$candidate" || { echo "PR head changed" >&2; exit 1; }
 
-# Explicit dispatch is supported even when the previous event used GITHUB_TOKEN.
-# docs.yml is read-only and checks the branch head; normal protection still gates merge.
-gh workflow run docs.yml --repo "$repo" --ref "$branch"
+# Only pull_request checks qualify here. Never approve reviews or bypass checks.
 gh pr merge "$number" --repo "$repo" --auto --squash --match-head-commit "$candidate"
 printf 'Public version %s proposed in PR #%s; required checks gate automatic merge.\n' "$version" "$number"
 if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then

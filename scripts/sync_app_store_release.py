@@ -80,7 +80,12 @@ def render(root: Path, record: dict) -> dict[str, str]:
     link = "https://apps.apple.com/ca/app/my-t-data/id6780299502"
     result = {RECORD: json.dumps(record, indent=2, ensure_ascii=False) + "\n"}
     for name in READMES:
-        line = f"**My T {version}** · [App Store]({link}) · {released[:10]} (UTC)"
+        day = dt.date.fromisoformat(released[:10])
+        if name == "README.md":
+            date = f"{day:%B} {day.day}, {day.year} (UTC)"
+        else:
+            date = f"{day.year} 年 {day.month} 月 {day.day} 日（UTC）"
+        line = f"**My T {version}** · [App Store]({link}) · {date}"
         result[name] = marked_line((root / name).read_text(encoding="utf-8"), "current", line)
     guide = (root / GUIDE).read_text(encoding="utf-8")
     for lang, title, source in [

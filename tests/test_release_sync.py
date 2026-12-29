@@ -71,7 +71,8 @@ class GeneratedDocsTests(unittest.TestCase):
         before = self.snapshot()
         for name in sync.READMES:
             self.assertIn(b"**My T 9.04.1**", before[name])
-            self.assertIn(b"2025-03-04 (UTC)", before[name])
+            date = "March 4, 2025 (UTC)" if name == "README.md" else "2025 年 3 月 4 日（UTC）"
+            self.assertIn(date.encode(), before[name])
             self.assertIn(b"myt-6.01-", before[name])
         self.assertEqual(before[sync.GUIDE].count(b"**9.04.1**"), 3)
         self.assertNotIn(b"untrusted text", b"".join(before.values()))
@@ -195,16 +196,14 @@ elif args[:2] not in [['workflow','run'],['pr','merge']]:
         path = self.directory / "calls"
         return [json.loads(line) for line in path.read_text().splitlines()] if path.exists() else []
 
-    def test_change_proposes_only_json_dispatches_ci_and_never_pushes_main(self):
+    def test_change_requests_protected_merge_without_manual_check_substitution(self):
         self.changed_record()
         result = self.propose()
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(self.git("ls-remote", "origin", "refs/heads/main").split()[0], self.base)
         self.assertEqual(self.git("diff", "--name-only", self.base, "HEAD").strip(), "docs/app-store-release.json")
         calls = self.calls()
-        dispatch = next(c for c in calls if c[:2] == ["workflow", "run"])
-        self.assertEqual(dispatch[2], "docs.yml")
-        self.assertTrue(dispatch[-1].startswith("automation/app-store-version-5.32-"))
+        self.assertFalse(any(c[:2] in (["workflow", "run"], ["pr", "review"]) for c in calls))
         merge = next(c for c in calls if c[:2] == ["pr", "merge"])
         self.assertIn("--auto", merge)
         self.assertIn("--match-head-commit", merge)

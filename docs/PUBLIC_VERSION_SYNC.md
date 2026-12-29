@@ -26,17 +26,24 @@ A repeat lookup with no changes creates no commit. A stale display can be
 repaired even if the version record is current. A changed listing goes to a
 version-and-base-specific branch. The job checks the changed paths, verifies
 an existing candidate before reusing it, creates or reuses a pull request,
-dispatches the read-only documentation checks and requests a squash merge
+and requests a squash merge
 pinned to the candidate commit.
 
 ## Repository settings and recovery
 
 Keep workflow permissions read-only by default. The sync job alone requests
-contents, pull request and Actions write permissions. GitHub’s combined option
+contents and pull request write permissions. GitHub’s combined option
 for creating and approving pull requests is required for creation. The job
 never approves its own changes. Enable squash merging and auto-merge. Keep
 strict checks for links, public-boundary, language-parity and secrets on main.
 The job never pushes to main or bypasses protection.
+
+For bot-created pull requests, GitHub can require approval to start the
+read-only pull request checks. A separate maintainer-side verifier compares
+the candidate with Apple’s listing and the exact expected documentation
+changes before authorizing that run. It does not approve a pull request or
+merge code. If the verifier is offline, the proposal waits. A manual
+workflow dispatch alone cannot satisfy the required PR checks.
 
 If a run fails, check its log and the candidate PR. Resolve failed checks or
 missing permissions and rerun on main. Verify the merged record, then run
