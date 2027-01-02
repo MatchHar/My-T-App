@@ -7,7 +7,7 @@
 <!-- public-release:en -->
 | Channel | Verified version | Availability |
 | --- | --- | --- |
-| **Public App Store** | **8.19** | [Apple release time](https://itunes.apple.com/lookup?id=6780299502&country=ca) `2026-12-28T03:30:30Z` · [App Store](https://apps.apple.com/ca/app/my-t-data/id6780299502) |
+| **Public App Store** | **8.21** | [Apple release time](https://itunes.apple.com/lookup?id=6780299502&country=ca) `2027-01-02T02:50:21Z` · [App Store](https://apps.apple.com/ca/app/my-t-data/id6780299502) |
 | **My T Companion** | [signed deployment recommendation](https://raw.githubusercontent.com/MatchHar/My-T-Companion/main/hostbox/myt-stack.json) · [upstream latest](https://github.com/MatchHar/My-T-Companion/releases/latest) | HostBox deploys the signed recommendation; My T also discovers capabilities at `/api/v1/capabilities`. A newer upstream tag is informational until validated. |
 
 **Changes in 8.19**
@@ -37,7 +37,7 @@ is completed.
 <!-- public-release:zh-Hans -->
 | 渠道 | 已核对版本 | 可用状态 |
 | --- | --- | --- |
-| **App Store 公开版** | **8.19** | [Apple 发布时间](https://itunes.apple.com/lookup?id=6780299502&country=ca) `2026-12-28T03:30:30Z` · [App Store](https://apps.apple.com/ca/app/my-t-data/id6780299502) |
+| **App Store 公开版** | **8.21** | [Apple 发布时间](https://itunes.apple.com/lookup?id=6780299502&country=ca) `2027-01-02T02:50:21Z` · [App Store](https://apps.apple.com/ca/app/my-t-data/id6780299502) |
 | **My T Companion** | [签名部署建议](https://raw.githubusercontent.com/MatchHar/My-T-Companion/main/hostbox/myt-stack.json) · [上游最新版本](https://github.com/MatchHar/My-T-Companion/releases/latest) | HostBox 部署签名建议版本；My T 还会通过 `/api/v1/capabilities` 发现能力。较新的上游标签在验证前只作提示。 |
 
 **8.19 更新内容**
@@ -63,7 +63,7 @@ My T 包括长期停车与车辆活动监控、真实观测的锁车／开闭／
 <!-- public-release:zh-Hant -->
 | 渠道 | 已核對版本 | 可用狀態 |
 | --- | --- | --- |
-| **App Store 公開版** | **8.19** | [Apple 發布時間](https://itunes.apple.com/lookup?id=6780299502&country=ca) `2026-12-28T03:30:30Z` · [App Store](https://apps.apple.com/ca/app/my-t-data/id6780299502) |
+| **App Store 公開版** | **8.21** | [Apple 發布時間](https://itunes.apple.com/lookup?id=6780299502&country=ca) `2027-01-02T02:50:21Z` · [App Store](https://apps.apple.com/ca/app/my-t-data/id6780299502) |
 | **My T Companion** | [簽章部署建議](https://raw.githubusercontent.com/MatchHar/My-T-Companion/main/hostbox/myt-stack.json) · [上游最新版本](https://github.com/MatchHar/My-T-Companion/releases/latest) | HostBox 會部署簽章建議版本；My T 也會透過 `/api/v1/capabilities` 探測能力。較新的上游標籤在驗證前只作提示。 |
 
 **8.19 更新內容**
